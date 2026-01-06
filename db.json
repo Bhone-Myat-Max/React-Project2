@@ -1,0 +1,19 @@
+{
+    "product":[
+        {
+            "id": 1,
+            "name": "pen",
+            "price": "123"
+        },
+        {
+            "id": 2,
+            "name": "book",
+            "price": "100"
+        },
+        {
+            "id": 3,
+            "name": "pencil",
+            "price": "200"
+        }
+    ]
+}
